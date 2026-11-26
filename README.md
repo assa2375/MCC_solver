@@ -1,4 +1,4 @@
-# MKT Solver — расчёт контурных токов
+# MCC Solver — расчёт контурных токов
 
 Небольшой учебный проект на Python: решение системы контурных уравнений,
 составленных по **методу контурных токов (МКТ)**.
@@ -50,7 +50,7 @@
 
 ```bash
 git clone <url>
-cd mkt-solver
+cd MCC
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -120,7 +120,7 @@ pytest -v
 
 ```
 mkt-solver/
-├── mkt_solver.py
+├── MCC.py
 ├── tests/
 │   └── test_solver.py
 ├── requirements.txt
