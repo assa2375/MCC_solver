@@ -59,7 +59,7 @@ pip install -r requirements.txt
 ## Использование
 
 ```bash
-python mkt_solver.py
+python MCC.py
 ```
 
 Пример сессии для двух контуров:
