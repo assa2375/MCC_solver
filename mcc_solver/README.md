@@ -50,7 +50,7 @@
 
 ```bash
 git clone <url>
-cd MCC
+cd mcc_solver
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
