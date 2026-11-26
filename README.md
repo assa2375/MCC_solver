@@ -119,7 +119,7 @@ pytest -v
 ## Структура проекта
 
 ```
-mkt-solver/
+MCC_solver/
 ├── MCC.py
 ├── tests/
 │   └── test_solver.py
